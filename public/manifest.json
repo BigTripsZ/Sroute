@@ -1,0 +1,93 @@
+{
+  "name": "Sroute - Smart Route Banking",
+  "short_name": "Sroute",
+  "description": "Smart Route For Your Cash Flow - Modern Digital Banking with Neumorphic Design",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#06b6d4",
+  "categories": ["finance", "productivity"],
+  "screenshots": [
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sroute-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Transfer Money",
+      "short_name": "Transfer",
+      "description": "Send money to friends and family",
+      "url": "/transfers",
+      "icons": [
+        {
+          "src": "/sroute-logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "View Transactions",
+      "short_name": "Transactions",
+      "description": "Check your transaction history",
+      "url": "/transactions",
+      "icons": [
+        {
+          "src": "/sroute-logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Add Money",
+      "short_name": "Add Money",
+      "description": "Add funds to your account",
+      "url": "/add-money",
+      "icons": [
+        {
+          "src": "/sroute-logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
