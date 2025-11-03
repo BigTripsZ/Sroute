@@ -20,6 +20,7 @@ export function CurrencyProvider({ children }: { children: React.ReactNode }) {
         const data = await response.json()
         const countryCode = data.country_code || null
         setCurrency(getCurrencyFromCountry(countryCode))
+        console.log("[v0] Detected country:", countryCode)
       } catch (error) {
         console.error("[v0] Error fetching country from IP:", error)
         setCurrency(getDefaultCurrency())
